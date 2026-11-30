@@ -1,0 +1,44 @@
+{
+  "name": "teddy-local-ai-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0 <23"
+  },
+  "packageManager": "npm@10.9.2",
+  "scripts": {
+    "web:install": "npm ci",
+    "web:dev": "node web/scripts/dev.mjs",
+    "web:dev:client": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "web:dev:server": "tsx watch web/server/src/index.ts",
+    "web:clean": "node web/scripts/clean.mjs",
+    "web:typecheck": "vue-tsc --noEmit -p tsconfig.client.json && tsc --noEmit -p tsconfig.server.json",
+    "web:build": "npm run web:clean && npm run web:typecheck && vite build && tsc -p tsconfig.server.json",
+    "web:start": "node web/dist/server/index.js",
+    "web:test": "npm run web:typecheck && npm run web:test:unit && npm run web:test:component && npm run web:test:integration && npm run web:test:smoke && npm run web:test:browser && npm run web:test:python",
+    "web:test:unit": "vitest --run --passWithNoTests web-tests/unit",
+    "web:test:component": "vitest --run --passWithNoTests web-tests/component",
+    "web:test:integration": "vitest --run --passWithNoTests web-tests/integration",
+    "web:test:smoke": "vitest --run --passWithNoTests web-tests/smoke",
+    "web:test:browser": "playwright test --reporter=line --pass-with-no-tests",
+    "web:test:python": "python -m unittest discover -s tests -p \"test_*.py\""
+  },
+  "dependencies": {
+    "pinia": "^3.0.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.10.0",
+    "@vitejs/plugin-vue": "^5.2.0",
+    "@vue/test-utils": "^2.4.6",
+    "axe-core": "^4.10.0",
+    "fake-indexeddb": "^6.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.0",
+    "vue-tsc": "^2.2.0"
+  }
+}

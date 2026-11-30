@@ -1,0 +1,227 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create environment-based runtime configuration in `runtime_config.py`": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950974600
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950984683
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951104277
+      }
+    ],
+    "1.2 Create the standard-library Ollama API client in `ollama_client.py`": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950976608
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951110049
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951306358
+      }
+    ],
+    "2.1 Update `ask.py` to use runtime configuration and `OllamaClient`": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950976881
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951314117
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951821150
+      }
+    ],
+    "2.2 Update `chat.py` to use runtime configuration and `OllamaClient`": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950977175
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951314435
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951821855
+      }
+    ],
+    "2.3 Update `doc_chat.py` for configurable paths, shared API calls, and safe index persistence": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950977396
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951314745
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951822300
+      }
+    ],
+    "3.1 Create `init_models.py` as the initialization entry point": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950977535
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951828542
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795952057612
+      }
+    ],
+    "4. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950977661
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795952063343
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795952116318
+      }
+    ],
+    "5.1 Create the root `Dockerfile` and `.dockerignore`": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950977796
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795952121684
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795952407115
+      }
+    ],
+    "5.2 Create `compose.yaml` with `ollama`, `init`, and `cli` services": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950977925
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795952413299
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795953001750
+      }
+    ],
+    "6.1 Update `README.md` with Docker Mode lifecycle and troubleshooting commands": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950978062
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795953008536
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795953094574
+      }
+    ],
+    "8. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795950978199
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795953102190
+      },
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795954641691
+      }
+    ],
+    "1. Build the shared runtime and Ollama client foundation": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951306881
+      }
+    ],
+    "2. Refactor the existing Python command-line tools onto the shared runtime": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795951822787
+      }
+    ],
+    "3. Implement explicit, repeatable model initialization": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795952057983
+      }
+    ],
+    "5. Add the Docker image and Compose runtime": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795953002256
+      }
+    ],
+    "6. Add PowerShell-ready operation guidance": [
+      {
+        "executionId": "3f18e61a-baa9-40d6-8342-eaad05a2a4da",
+        "chatSessionId": "sess_0c63e87e-5a7b-4652-bc18-9c9ba0885cde",
+        "timestamp": 1795953094878
+      }
+    ]
+  }
+}

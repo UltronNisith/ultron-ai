@@ -1,0 +1,81 @@
+services:
+  ollama:
+    image: ollama/ollama:0.5.13
+    environment:
+      OLLAMA_HOST: 0.0.0.0:11434
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - type: volume
+        source: ollama-models
+        target: /root/.ollama
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - OLLAMA_HOST=127.0.0.1:11434 ollama list >/dev/null 2>&1
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 10s
+    restart: unless-stopped
+
+  init:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    profiles:
+      - tools
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      LOAI_MODELFILE: /workspace/Modelfile
+      LOAI_API_WAIT_SECONDS: "120"
+    volumes:
+      - type: bind
+        source: "${LOAI_PROJECT_ROOT:-.}"
+        target: /workspace
+        read_only: true
+    command:
+      - init_models.py
+    restart: "no"
+
+  cli:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    profiles:
+      - tools
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      LOAI_DOCS_DIR: /data/docs
+      LOAI_OUTPUTS_DIR: /data/outputs
+      LOAI_INDEX_PATH: /var/lib/loai/index.json
+    volumes:
+      - type: bind
+        source: "${LOAI_PROJECT_ROOT:-.}"
+        target: /workspace
+        read_only: true
+      - type: bind
+        source: "${LOAI_DOCS_HOST_PATH:-./docs_to_chat}"
+        target: /data/docs
+        read_only: true
+      - type: bind
+        source: "${LOAI_OUTPUTS_HOST_PATH:-./outputs}"
+        target: /data/outputs
+      - type: volume
+        source: document-index
+        target: /var/lib/loai
+    command:
+      - chat.py
+    stdin_open: true
+    tty: true
+    restart: "no"
+
+volumes:
+  ollama-models:
+  document-index:

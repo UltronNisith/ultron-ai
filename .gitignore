@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+index.json
+outputs/*
+!outputs/.gitkeep
+
+node_modules/
+web/dist/
+
+# Test temp dirs and local Kiro settings (may hold credentials)
+tests/tmp*/
+.pytest_cache/
+.kiro/settings/

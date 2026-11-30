@@ -1,0 +1,32 @@
+# Repository metadata and specifications
+.git/
+.gitignore
+.kiro/
+
+# Python environments, bytecode, and tool caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+tests/tmp*/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated output and document indexes
+outputs/
+index.json
+*.index
+*.index.json
+
+# User-provided documents
+docs_to_chat/
+
+# Local model data
+.ollama/
+models/
+ollama-models/
+*.gguf
+*.safetensors

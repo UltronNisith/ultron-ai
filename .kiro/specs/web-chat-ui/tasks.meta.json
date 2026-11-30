@@ -1,0 +1,205 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create the root Node/Vue project scaffolding": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956473155
+      },
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956485041
+      },
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795967238858
+      }
+    ],
+    "1.2 Define shared browser-visible contracts and limits": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956473639
+      },
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795967244287
+      },
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795971002394
+      }
+    ],
+    "2.1 Implement startup configuration, fixed routes, and static asset serving": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956473946
+      },
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795971008134
+      }
+    ],
+    "2.2 Implement Host, Origin, media-type, body, and schema guards": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956474298
+      }
+    ],
+    "2.3 Implement safe model discovery and exact model authorization": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956474499
+      }
+    ],
+    "2.4 Implement normalized NDJSON chat streaming": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956474735
+      }
+    ],
+    "2.5 Implement request cancellation, concurrency limits, safe logging, and graceful shutdown": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956474949
+      }
+    ],
+    "3. Backend checkpoint": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956475167
+      }
+    ],
+    "4.1 Implement versioned IndexedDB storage, queuing, and recovery": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956475421
+      }
+    ],
+    "4.2 Implement the same-origin backend client and stream-event parser": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956475629
+      }
+    ],
+    "4.3 Implement Pinia initialization, models, and conversation actions": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956475799
+      }
+    ],
+    "4.4 Implement streaming generation, stop, retry, and context construction": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956476031
+      }
+    ],
+    "5.1 Implement the application shell and responsive conversation navigation": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956476215
+      }
+    ],
+    "5.2 Implement model selection, transcript, messages, and announcements": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956476455
+      }
+    ],
+    "5.3 Implement the composer, stop/retry controls, confirmation dialog, and notices": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956477080
+      }
+    ],
+    "5.4 Implement local styling, viewport behavior, and focus presentation": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956477268
+      }
+    ],
+    "6. Browser feature checkpoint": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956477495
+      }
+    ],
+    "7.1 Wire the application entry point and production build pipeline": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956477697
+      }
+    ],
+    "7.2 Enforce production privacy and release-scope boundaries": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956477960
+      }
+    ],
+    "8.1 Create the multi-stage web Docker image and build exclusions": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956478229
+      }
+    ],
+    "8.2 Integrate the web service into Compose without changing existing workflows": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956478493
+      }
+    ],
+    "9.1 Finalize root non-watch build, start, and test orchestration": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956478745
+      }
+    ],
+    "10. Update operator documentation for web chat": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956479031
+      }
+    ],
+    "11. Live smoke-test checkpoint": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795956479244
+      }
+    ],
+    "1. Establish the Node, TypeScript, and Vue workspace": [
+      {
+        "executionId": "ec877be8-f1a9-47d1-93f5-0de2cc391e0f",
+        "chatSessionId": "sess_01d39459-bb07-453f-8ab9-eab0f0d15273",
+        "timestamp": 1795971002595
+      }
+    ]
+  }
+}
